@@ -5,9 +5,7 @@
 
 # Hi 👋, I'm **Janith Nirmal**
 
-### Information Technology Undergraduate at **SLIIT**  
-### Aspiring **Software & DevOps Engineer** 🚀  
-### Skilled in **MERN Stack & Cloud Technologies** ☁️
+
 
 </div>
 
