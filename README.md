@@ -13,7 +13,7 @@
 
 ## 👨‍💻 About Me
 
-- 🌱 I’m currently exploring **.NET, AWS, AI/ML, and Cloud Infrastructure**
+- 🌱 I'm currently exploring Software Engineering and Cloud Computing, while building practical skills through hands-on projects.
 - 💼 Check out my projects: **[My Portfolio](https://janith854.github.io/This-is-my-Portfolio/)**
 - 💬 Passionate about **React, Node.js, Cloud, and DevOps automation**
 - 📫 Reach me at: **janithnirmal29@gmail.com**
